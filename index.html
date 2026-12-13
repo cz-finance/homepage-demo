@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>年报研读 · 酒类企业问答库</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f6;color:#172f3c;font:15px/1.6 "Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+button,input,select{font:inherit}button,select{cursor:pointer}button,a,select{color:#06685f}button{border:0;background:none;padding:0}button:hover,a:hover{text-decoration:underline}
+main,.wrap{max-width:1380px;margin:auto;padding:0 44px}header{background:#123440;color:white}
+.wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px}
+.brand,.flex,.switch{display:flex;align-items:center;gap:12px}.mark{display:flex;align-items:end;gap:4px;border-bottom:2px solid #83d8c8;padding:0 2px 4px;height:27px}.mark i{width:5px;background:#83d8c8;height:9px}.mark i:nth-child(2){height:16px}.mark i:last-child{height:21px}
+.brand b{font-size:20px;letter-spacing:1px}.brand span{color:#cae0e1;font-size:14px;border-left:1px solid #617d84;padding-left:15px}.scope{color:#d3e7e5;font-size:14px;letter-spacing:.3px}
+.intro{margin:28px 0 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}h1,h2,p{margin:0}h1{font-size:28px;letter-spacing:.5px}h2{font-size:18px}small,.muted{color:#576f79;font-size:13px}
+.switch{gap:0;background:#e2eaea;border-radius:8px;padding:4px}.switch button{padding:5px 16px;font-size:14px;color:#526977}.switch .active{background:white;font-weight:700;border-radius:5px;color:#03685f;box-shadow:0 1px 3px #263f4d1f}
+form{display:flex;padding:6px;gap:10px;background:#fff;border:1px solid #83aaa6;border-radius:10px;box-shadow:0 3px 9px #11323207}form:focus-within{outline:2px solid #62ae9e}
+input{flex:1;width:0;min-width:0;padding:7px 15px;color:#102e3c;border:none;outline:none;font-size:17px}form button{border-radius:6px;padding:10px 26px;background:#00695f;color:#fff;font-weight:bold;white-space:nowrap}form button:hover{background:#00544d;text-decoration:none}
+nav{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin:12px 0 22px;font-size:14px}nav select{border:0;background:none;max-width:160px}nav button:last-child{margin-left:auto}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);align-items:start;gap:20px}
+.panel,details{background:white;border:1px solid #d9e4e4;border-radius:12px;overflow:hidden} .panel{padding:22px 25px}.head{display:flex;align-items:center;gap:12px;justify-content:space-between;margin-bottom:15px}
+.status{color:#00675b;background:#e2f5ed;border-radius:5px;font-size:13px;padding:3px 9px}.warn{background:#fff1db;color:#8c4d00}
+.answer{font-weight:600;font-size:21px;line-height:1.75;margin:12px 0 15px;overflow-wrap:anywhere}
+.ref{padding:4px 10px;display:inline-block;background:#eaf3f3;border:1px solid #cbe0dd;color:#046259;font-size:13px;border-radius:6px;margin:2px 7px 4px 0}
+.meta{border-top:1px solid #e3eaeb;margin-top:16px;padding-top:12px;font-size:13px;color:#526b78}.meta p{margin:4px 0}.meta b{color:#284956;margin-right:12px}
+.factTitle{margin:18px 0 9px;display:flex;justify-content:space-between;font-size:14px;gap:8px}
+.chartrow{display:grid;grid-template-columns:20px 78px 1fr 104px 48px;gap:6px;align-items:center;font-size:14px;line-height:2.15}
+.bar{height:9px;border-radius:0 2px 2px 0;background:#d2e0e2}.bar.good{background:#098477}.num{text-align:right}.rank{color:#6d838b;font:13px Georgia}
+.n{display:inline-block;font-size:12px;padding:2px 7px;margin-right:8px;background:#00695f;color:white;border-radius:4px}
+.sourceName{font-size:17px;margin:9px 0 3px}.sourceline{font-size:13px;color:#546d79;overflow-wrap:anywhere}.scroller{overflow:auto;margin:14px 0 9px}
+table{border-collapse:collapse;white-space:nowrap;font-size:13px;width:100%;line-height:1.5}th,td{padding:8px 9px;text-align:right;border-bottom:1px solid #e3ecec}th:first-child,td:first-child{text-align:left;max-width:178px;min-width:100px;white-space:normal}th{color:#496572;background:#f0f5f5;font-weight:500}.sel td{background:#ddf4eb;color:#005b52;font-weight:bold}
+.read{margin-top:14px;line-height:1.9;padding:12px 15px;background:#f1f6f6;font-size:15px;white-space:pre-line;max-height:420px;overflow:auto}
+.scores{display:flex;gap:16px;font-size:13px;flex-wrap:wrap;color:#48636d;margin:14px 0 0}a{text-decoration:none;font-weight:600;white-space:nowrap}.external{font-size:14px;display:flex;gap:20px;margin:14px 0 0}
+details{margin-top:18px;padding:15px 22px}summary{cursor:pointer;font-weight:600}
+#hits{margin-bottom:25px}#hits button{display:grid;grid-template-columns:32px 100px minmax(0,1fr) 124px 112px;gap:12px;width:100%;text-align:left;align-items:center;padding:12px 2px;border-top:1px solid #e4ecec;color:#355763;font-size:14px}
+#hits button span:nth-child(3){overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.mini{padding:6px 11px;background:#eff5f4;border-radius:5px}dialog{max-width:min(720px,94vw);border:0;border-radius:12px;padding:24px}dialog::backdrop{background:#17354177}
+#sample div{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}footer{padding:6px 0 22px;font-size:13px;color:#627884}#more{font-size:13px}#error{margin:12px 0;color:#894414}
+@media(max-width:960px){.grid{grid-template-columns:1fr}.wrap,main{padding:0 18px}.intro,.wrap{flex-wrap:wrap}.scope{font-size:12px}.intro{margin-top:18px}h1{font-size:22px}.panel{padding:16px}#hits button{grid-template-columns:28px 80px minmax(0,1fr)}#hits button small{display:none}.chartrow{grid-template-columns:18px 65px 1fr 94px 40px;font-size:12px}.brand span{display:none}nav{gap:10px;font-size:13px}input{padding:5px;font-size:15px}form button{padding:9px 14px}.answer{font-size:18px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><div class="mark"><i></i><i></i><i></i></div><b>年报研读</b><span>酒类企业问答库</span></div><div class="scope" id="stats"></div></div></header>
+<main>
+<div class="intro"><h1>查阅 2024 年上市公司年报</h1><div class="switch"><button id="base">首轮检索</button><button id="final" class="active">改进后</button></div></div>
+<form id="form"><input id="q" required maxlength="220" aria-label="财报问题" placeholder="输入公司简称或代码，例如“泸州老窖的归母净利润是多少？”"><button>提问　→</button></form>
+<nav><span class="muted">试一试</span><button data-i="4">直销收入占比</button><button data-i="6">营收前三名</button><button data-i="7">扭亏公司</button><button data-i="8">U8 销量占比</button><select aria-label="十道测评题" id="examples"><option value="">全部 10 题</option></select><button id="scope">查看样本与口径 ↗</button></nav>
+<p role="status" id="error" hidden></p><div id="result" aria-live="polite"></div>
+<footer>来源为巨潮资讯的年报全文。页码按 PDF 页序计算，金额按合并口径，排名仅覆盖本库样本。</footer>
+</main>
+<dialog id="sample"><button style="float:right" onclick="this.parentElement.close()">关闭 ×</button><h2>样本与口径</h2><p>点击公司名可填入问题。支持全年营业收入、归母净利润、扣非归母净利润、经营现金流净额、总资产及每股收益等常用指标。问原因或分项时，请核对原文。2023 年数据取自同一份年报的比较列。</p><div></div></dialog>
+<script>
+const $=i=>document.getElementById(i), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let info,r,baseline=false,version=0;
+const compact=s=>s.replace(/^第.节/,'').slice(0,25);
+const openRef=j=>'<button class="ref" data-ref="'+j+'">['+j+'] '+esc(r.hits[j-1].name)+' · PDF '+r.hits[j-1].page+' 页</button>';
+const heading=(x,y)=>'<div class="head"><h2>'+x+'</h2>'+y+'</div>';
+function chart(){
+ if(r.items.length<2)return '';
+ const flip=r.items.some(a=>!a.match);
+ const max=Math.max(...r.items.map(a=>Math.abs(+a.value)),1);
+ const rows=r.items.map((a,i)=>{
+ let good=r.refs.includes(a.ref);
+ return '<div class="chartrow"><span class="rank">'+(i+1)+'</span><span>'+esc(a.name)+'</span><div class="bar '+(good?'good':'')+'" style="width:'+Math.max(.7,100*Math.abs(+a.value)/max)+'%;'+(+a.value<0?'background:#bc7151':'')+'"></div><span class="num">'+esc(a.formatted)+'</span><button data-ref="'+a.ref+'">['+a.ref+']</button></div>';
+ });
+ let items=flip?'<div class="scroller"><table><tr><th>公司</th><th>2023 年（元）</th><th>2024 年（元）</th><th>出处</th></tr>'+[...r.items].sort((a,b)=>b.match-a.match).map(a=>'<tr class="'+(a.match?'sel':'')+'"><td>'+esc(a.name)+'</td><td>'+esc(a.prior)+'</td><td>'+esc(a.value)+'</td><td><button data-ref="'+a.ref+'">['+a.ref+']</button></td></tr>').join('')+'</table></div>':rows.join('');
+ return '<div class="factTitle"><b>'+esc(r.metric)+(flip?' · 由负转正':' · 样本比较')+'</b><small>已核对 '+r.items.length+' / '+r.scope.length+' 家</small></div>'+items;
+}
+function show(j){
+ const d=r.hits[j-1];if(!d)return;
+ const item=r.items.find(a=>a.ref===j);
+ const rows=d.rows||[],annual=rows[0]?.[4]==='2022年'&&rows[0]?.[1]==='2024年',channel=rows[0]?.length===6&&d.header===2&&rows[1]?.[2]==='占营业收入比重';
+ let render=rows.length?'<div class="scroller"><table>'+rows.map((row,k)=>{
+ let head=k<d.header||row[1]==='2024年末',tag=head?'th':'td';
+ let selected=item?.labels.includes(row[0]);
+ let cells=row.map((cell,i)=>{
+ if(annual&&i===4)return '';
+ if(channel&&[3,4].includes(i))return '';
+ if(channel&&k===1&&i===1)return '<th>金额（元）</th>';
+ return '<'+tag+'>'+esc(cell||((i===0&&head)?(k===0?'项目':'') : ''))+'</'+tag+'>';
+ }).join('');
+ return '<tr class="'+(selected?'sel':'')+'">'+cells+'</tr>';
+ }).join('')+'</table></div>':'<div class="read">'+esc(d.text)+'</div>';
+ let note=channel?'<small>节选本期与同比列，上年同期明细见原页。</small>':annual?'<small>节选 2024 年、2023 年和同比列。2022 年数据见原页。</small>':'';
+ let help=d.header_page?'<small>表头承接 PDF 第 '+d.header_page+' 页。 </small>':'';
+ $('evidence').innerHTML=heading('年报原文','<span class="muted">证据 '+j+' / '+r.hits.length+'</span>')+
+ '<div class="sourceName"><span class="n">'+j+'</span><b>'+esc(d.name)+' 2024 年年度报告</b>　<small>PDF 第 '+d.page+' 页</small></div>'+
+ '<div class="sourceline">'+esc(d.section)+'　·　'+esc(d.id)+'</div>'+render+help+note+
+ '<div class="scores"><span>向量余弦 <b>'+d.cosine.toFixed(3)+'</b></span><span>BM25 <b>'+d.bm25.toFixed(2)+'</b></span><span>RRF <b>'+d.rrf.toFixed(4)+'</b></span></div>'+
+ '<div class="external"><a href="/pdf/'+d.code+'#page='+d.page+'" target="_blank" rel="noopener">打开本地原页 ↗</a><a href="'+esc(d.url)+'" target="_blank" rel="noopener noreferrer">巨潮资讯原文 ↗</a></div>';
+}
+function render(){
+ const warn=r.status!=='已作答',has=r.hits.length;
+ let meta=has?'<div class="meta"><p><b>检索方式</b>128 维 LSA 向量 + BM25　·　RRF 融合</p><p><b>检索词</b>'+esc(r.query)+'</p><p><b>召回范围</b>'+r.scope.length+' 家公司　·　'+has+' 个证据块</p></div>':'';
+ let left=heading('回答','<span class="status '+(warn?'warn':'')+'">'+esc(r.status)+'</span>')+
+ '<p class="answer">'+esc(r.answer)+'</p>'+r.refs.map(openRef).join('')+chart()+meta;
+ let list=r.hits.map((d,i)=>'<button data-ref="'+(i+1)+'"><b>['+(i+1)+']</b><b>'+esc(d.name)+'</b><span>'+esc(d.id)+'　'+esc(compact(d.section))+'　'+esc(d.text.slice(0,70))+'</span><small>向量 '+d.cosine.toFixed(3)+'</small><small>BM25 '+d.bm25.toFixed(2)+'</small></button>').join('');
+ $('result').innerHTML=has?'<div class="grid"><section class="panel">'+left+'</section><section id="evidence" class="panel"></section></div><details id="hits"><summary>查看召回的 '+has+' 个块　 <small>点击任意一条切换原文</small></summary>'+list+'</details>':'<section class="panel">'+left+'</section>';
+ if(has)show(r.refs[0]||1);
+}
+async function ask(q){
+ if(!q?.trim())return;
+ let current=++version;
+ $('q').value=q;$('error').hidden=true;$('result').textContent='正在查找年报证据…';
+ try{
+ const res=await fetch('/ask?baseline='+(baseline?'1':'0')+'&q='+encodeURIComponent(q));
+ if(!res.ok)throw Error();const data=await res.json();if(version!==current)return;
+ r=data;render();
+ }catch(e){$('result').textContent='';$('error').textContent='请求失败，请检查本地服务是否正在运行。';$('error').hidden=false}
+}
+$('result').onclick=e=>{const j=e.target.closest('[data-ref]')?.dataset.ref;if(j){show(+j);$('evidence').scrollIntoView({block:'nearest',behavior:'smooth'})}};
+$('form').onsubmit=e=>{e.preventDefault();ask($('q').value)};
+$('examples').onchange=e=>{if(e.target.value!=='')ask(info.examples[+e.target.value]);e.target.value=''};
+$('scope').onclick=()=>$('sample').showModal();
+for(let id of ['base','final'])$(id).onclick=()=>{baseline=id==='base';$('base').classList.toggle('active',baseline);$('final').classList.toggle('active',!baseline);ask($('q').value)};
+document.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>ask(info.examples[+b.dataset.i]));
+fetch('/info').then(res=>res.json()).then(data=>{
+ info=data;
+ const sum=k=>info.stats.reduce((s,a)=>s+a[k],0).toLocaleString('en-US');
+ $('stats').textContent=info.stats.length+' 家公司　 /　'+sum('pages')+' 页年报　 /　'+sum('chunks')+' 个证据块';
+ info.examples.forEach((x,i)=>$('examples').add(new Option((i+1)+'. '+x,i)));
+ info.stats.forEach(a=>{let b=document.createElement('button');b.className='mini';b.textContent=a.name+' '+a.code;b.onclick=()=>{$('sample').close();$('q').value=a.name+'2024年';$('q').focus()};$('sample').querySelector('div').append(b)});
+ ask(info.examples[4])
+});
+</script>
+</body></html>
