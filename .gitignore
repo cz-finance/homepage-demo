@@ -7,6 +7,7 @@ __pycache__/
 *.pyc
 data/
 *.pdf
+!/submission/conclusion.pdf
 *.log
 .DS_Store
 *.local
